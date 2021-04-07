@@ -1,1 +1,1 @@
-custom footer?
+are you hyperbitcoinized yet?
